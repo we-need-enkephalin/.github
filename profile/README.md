@@ -10,5 +10,5 @@ NextWave는 팀 협업을 도와주는 SaaS 입니다.
 
 | member | role |
 | --- | --- |
-| [kusuri12](https://github.com/kusuri12-10) | Backend Dev | 
+| [kusuri12](https://github.com/kusuri12-09) | Backend Dev | 
 | [heewon0010](https://github.com/heewon0010) | Frontend Dev | 
